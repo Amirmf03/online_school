@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases
+db.sqlite3
+db.sqlite3-journal
+
+# Environments
+.env
+*.env
+venv/
+.venv/
+env/
+ENV/
+
+# Media files (User uploads)
+/media/
+
+# Static files (Collected static)
+/staticfiles/
+
+# OS directories
+.DS_Store
+Thumbs.db
